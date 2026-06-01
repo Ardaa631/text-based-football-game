@@ -1,6 +1,6 @@
 # Text-Based Futbol Kariyer Oyunu ⚽
 
-Kendi çapımda geliştirdiğim basit bir konsol futbol menajer oyunu.
+Kendi çapımda 3 günde geliştirdiğim basit bir konsol tabanlı futbol oyun.
 
 ## Mevcut Özellikler
 - Coin sistemi
