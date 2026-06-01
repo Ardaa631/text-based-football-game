@@ -16,4 +16,4 @@ Kendi çapımda 3 günde geliştirdiğim basit bir konsol tabanlı futbol oyun.
 
 ## Nasıl Çalıştırılır
 ```bash
-python main.p
+python main.py
